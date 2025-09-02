@@ -4,8 +4,8 @@ import random
 from random import randint
 
 
-WIDTH = 500
-HEIGHT = 500
+WIDTH = 1200
+HEIGHT = 800
 
 ############################################################
 # Stjernefarger, fordeling og funkling
